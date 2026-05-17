@@ -1,0 +1,25 @@
+# Core deep learning (PyTorch with MPS support on macOS)
+torch
+torchvision
+
+# Data processing
+numpy
+pandas
+pillow
+
+# Visualization
+matplotlib
+seaborn
+
+# Classical ML & metrics
+scikit-learn
+
+# Hyperparameter optimization
+optuna
+
+# Jupyter environment
+jupyter
+ipykernel
+
+# Utilities
+tqdm
